@@ -1,6 +1,6 @@
 {
   "reporting_basis": "target_month",
-  "generated_at": "2026-12-16T08:01:55.660642+00:00",
+  "generated_at": "2026-12-16T08:13:10.340375+00:00",
   "months": [
     {
       "month": "2025-11",
@@ -126,8 +126,8 @@
         "taxes": -100000,
         "insurance": -109124,
         "management_fees": -45000,
-        "commissions": 0,
         "supplies_repairs": 0,
+        "commissions": 0,
         "security_deposit": 0,
         "security_deposit_refund": 0
       }
@@ -180,8 +180,8 @@
         "insurance": -109124,
         "security_deposit_refund": -123500,
         "management_fees": 0,
-        "commissions": 0,
-        "supplies_repairs": 0
+        "supplies_repairs": 0,
+        "commissions": 0
       }
     },
     {
@@ -204,8 +204,8 @@
         "taxes": -100000,
         "insurance": -109124,
         "management_fees": 0,
-        "commissions": 0,
         "supplies_repairs": 0,
+        "commissions": 0,
         "security_deposit": 0,
         "security_deposit_refund": 0
       }
@@ -257,8 +257,8 @@
         "taxes": -100000,
         "insurance": -109124,
         "management_fees": 0,
-        "commissions": 0,
         "supplies_repairs": 0,
+        "commissions": 0,
         "security_deposit": 0
       }
     },
@@ -269,11 +269,11 @@
       "operating_expenses_cents": 244124,
       "mortgage_interest_cents": 653546,
       "mortgage_principal_cents": 174207,
-      "security_deposit_cents": 0,
+      "security_deposit_cents": 110000,
       "security_deposit_refund_cents": 290000,
       "operating_surplus_cents": 1045576,
       "net_balance_excluding_deposits_cents": 217823,
-      "net_balance_including_deposits_cents": -72177,
+      "net_balance_including_deposits_cents": 37823,
       "unknown_date_receipts_cents": 0,
       "categories": {
         "rent": 1289700,
@@ -283,9 +283,9 @@
         "insurance": -109124,
         "supplies_repairs": -35000,
         "security_deposit_refund": -290000,
+        "security_deposit": 110000,
         "management_fees": 0,
-        "commissions": 0,
-        "security_deposit": 0
+        "commissions": 0
       }
     },
     {
@@ -309,8 +309,8 @@
         "insurance": -109124,
         "security_deposit": 180000,
         "management_fees": 0,
-        "commissions": 0,
         "supplies_repairs": 0,
+        "commissions": 0,
         "security_deposit_refund": 0
       }
     },
@@ -334,8 +334,8 @@
         "insurance": -149762,
         "taxes": -100000,
         "management_fees": 0,
-        "commissions": 0,
         "supplies_repairs": 0,
+        "commissions": 0,
         "security_deposit": 0,
         "security_deposit_refund": 0
       }
@@ -368,8 +368,8 @@
     }
   ],
   "coverage": {
-    "unallocated_record_count": 1,
-    "unallocated_receipts_cents": 110000,
+    "unallocated_record_count": 0,
+    "unallocated_receipts_cents": 0,
     "unallocated_expenses_cents": 0,
     "historical_rows": 206,
     "all_records": 250,
