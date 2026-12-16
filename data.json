@@ -1,6 +1,6 @@
 {
   "reporting_basis": "target_month",
-  "generated_at": "2026-12-16T06:49:39.701281+00:00",
+  "generated_at": "2026-12-16T07:05:05.093581+00:00",
   "months": [
     {
       "month": "2025-11",
@@ -18,10 +18,10 @@
       "categories": {
         "supplies_repairs": -34535,
         "rent": 0,
-        "insurance": 0,
         "taxes": 0,
-        "commissions": 0,
         "management_fees": 0,
+        "commissions": 0,
+        "insurance": 0,
         "mortgage_interest": 0,
         "mortgage_principal": 0,
         "security_deposit": 0,
@@ -45,10 +45,10 @@
         "supplies_repairs": -221270,
         "rent": 546800,
         "security_deposit": 710000,
-        "insurance": 0,
         "taxes": 0,
-        "commissions": 0,
         "management_fees": 0,
+        "commissions": 0,
+        "insurance": 0,
         "mortgage_interest": 0,
         "mortgage_principal": 0,
         "security_deposit_refund": 0
@@ -180,8 +180,8 @@
         "insurance": -109124,
         "security_deposit_refund": -123500,
         "supplies_repairs": 0,
-        "commissions": 0,
-        "management_fees": 0
+        "management_fees": 0,
+        "commissions": 0
       }
     },
     {
@@ -204,8 +204,8 @@
         "taxes": -100000,
         "insurance": -109124,
         "supplies_repairs": 0,
-        "commissions": 0,
         "management_fees": 0,
+        "commissions": 0,
         "security_deposit": 0,
         "security_deposit_refund": 0
       }
@@ -232,8 +232,8 @@
         "insurance": -109124,
         "supplies_repairs": -39000,
         "security_deposit_refund": -30000,
-        "commissions": 0,
-        "management_fees": 0
+        "management_fees": 0,
+        "commissions": 0
       }
     },
     {
@@ -257,8 +257,8 @@
         "taxes": -100000,
         "insurance": -109124,
         "supplies_repairs": 0,
-        "commissions": 0,
         "management_fees": 0,
+        "commissions": 0,
         "security_deposit": 0
       }
     },
@@ -283,8 +283,8 @@
         "insurance": -109124,
         "supplies_repairs": -35000,
         "security_deposit_refund": -290000,
-        "commissions": 0,
         "management_fees": 0,
+        "commissions": 0,
         "security_deposit": 0
       }
     },
@@ -308,8 +308,8 @@
         "taxes": -100000,
         "insurance": -109124,
         "supplies_repairs": 0,
-        "commissions": 0,
         "management_fees": 0,
+        "commissions": 0,
         "security_deposit": 0,
         "security_deposit_refund": 0
       }
@@ -329,11 +329,37 @@
       "unknown_date_receipts_cents": 0,
       "categories": {
         "rent": 1339700,
-        "insurance": 0,
-        "taxes": 0,
         "supplies_repairs": 0,
-        "commissions": 0,
+        "taxes": 0,
         "management_fees": 0,
+        "commissions": 0,
+        "insurance": 0,
+        "mortgage_interest": 0,
+        "mortgage_principal": 0,
+        "security_deposit": 0,
+        "security_deposit_refund": 0
+      }
+    },
+    {
+      "month": "2026-12",
+      "reporting_basis": "target_month",
+      "rent_cents": 779900,
+      "operating_expenses_cents": 0,
+      "mortgage_interest_cents": 0,
+      "mortgage_principal_cents": 0,
+      "security_deposit_cents": 0,
+      "security_deposit_refund_cents": 0,
+      "operating_surplus_cents": 779900,
+      "net_balance_excluding_deposits_cents": 779900,
+      "net_balance_including_deposits_cents": 779900,
+      "unknown_date_receipts_cents": 0,
+      "categories": {
+        "rent": 779900,
+        "supplies_repairs": 0,
+        "taxes": 0,
+        "management_fees": 0,
+        "commissions": 0,
+        "insurance": 0,
         "mortgage_interest": 0,
         "mortgage_principal": 0,
         "security_deposit": 0,
@@ -346,10 +372,10 @@
     "unallocated_receipts_cents": 290000,
     "unallocated_expenses_cents": 0,
     "historical_rows": 206,
-    "all_records": 238,
+    "all_records": 245,
     "overlap_review_count": 10,
     "incomplete_source_rows": 5,
-    "unknown_date_receipts_cents": 1339700,
+    "unknown_date_receipts_cents": 2119600,
     "expense_coverage": "입력된 비용만 표시하며 미보고 비용은 포함되지 않습니다."
   },
   "allocation_summary": {
@@ -368,12 +394,18 @@
         "month": "2026-11",
         "owner_confirmed_rent_cents": 1339700,
         "nonitemized_cents": 0
+      },
+      {
+        "month": "2026-12",
+        "owner_confirmed_rent_cents": 779900,
+        "nonitemized_cents": 0
       }
     ],
     "owner_confirmed_rent_by_month_cents": {
       "2026-10": 1281600,
       "2026-09": 110000,
-      "2026-11": 1339700
+      "2026-11": 1339700,
+      "2026-12": 779900
     },
     "nonitemized_by_month_cents": {
       "2026-10": 75000
